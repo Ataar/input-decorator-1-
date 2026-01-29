@@ -1,4 +1,4 @@
-    import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 
 
     @Component({
@@ -7,14 +7,12 @@
     styleUrls: ['./app.component.scss']
     })
 
-
+    
+    export default class AppComponent {  
+        
+        name  = 'varsha'
 
  
-    export class AppComponent  {
-
-
-
-
     }
 
 
